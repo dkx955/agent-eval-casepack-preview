@@ -1,0 +1,43 @@
+name: Commercial license pilot
+description: Ask for a schema walkthrough, quote, or the USD 149 pilot.
+title: "[PILOT] "
+labels:
+  - pilot-request
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not post private traces, credentials, payment data, or personal data.
+        This form is only a public signal of buyer intent.
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request type
+      options:
+        - Private schema walkthrough
+        - Commercial license quote
+        - USD 149 pilot
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: Buyer role or team type
+      description: Example — eval lead at a coding-agent company. No personal name needed.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Intended internal evaluation use
+      description: Describe the evaluation family and required format without sharing private data.
+    validations:
+      required: true
+  - type: checkboxes
+    id: price
+    attributes:
+      label: Price acknowledgement
+      options:
+        - label: I understand that the defined pilot is USD 149 and no work starts until price and scope are accepted in writing.
+          required: true
+

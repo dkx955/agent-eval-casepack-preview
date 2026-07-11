@@ -58,8 +58,8 @@ Only an external human asking for a schema walkthrough, a commercial quote, or
 the USD 149 pilot counts. Stars, clones, automated traffic, and our own checks do
 not count.
 
-- Public baseline at launch: 0 external requests, 0 demo requests, 0 paid
-  acceptances.
+- Public baseline at `2026-07-11T17:49:06Z`: 0 external requests, 0 demo
+  requests, 0 paid acceptances.
 - First review deadline: 2026-07-25T18:00:00Z.
 - A silent listing is parked at that deadline. The segment is not killed until
   ten relevant priced exposures produce no human reply, or a buyer proves the
@@ -72,4 +72,3 @@ CC BY 4.0; the validator code is MIT-licensed. The preview contains no customer
 data, private traces, ChronoCell/Hyperion material, or copied benchmark tasks.
 The full pack does not exist yet and is not represented as finished inventory.
 No guarantee is made that the cases detect every form of reward hacking.
-
